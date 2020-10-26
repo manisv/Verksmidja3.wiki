@@ -27,3 +27,7 @@
 [Kóði](https://github.com/manisv/Verksmidja3/blob/main/bluetooth.py)
 
 [Vídeo](https://drive.google.com/file/d/1G5W2wJSFeXjP6sPPp8ZzjgNh_NVZ5Tlw/view?usp=sharing)
+
+* Verkefni 3.8
+1. SPI er synchronous serial communication interface og er notað í stutt fjarlægðarsamskipti
+2. 
