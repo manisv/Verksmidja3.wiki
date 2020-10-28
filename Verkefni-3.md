@@ -1,3 +1,7 @@
+* Verkefni 3.1
+1. Rasberry pi er getur verið með nettengingu og stýrikerfi
+2.
+
 * Verkefni 3.2
 
 [Arduino Kóði](https://github.com/manisv/Verksmidja3/blob/main/arduino-pi.ino)
